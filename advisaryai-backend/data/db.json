@@ -1,0 +1,883 @@
+{
+  "clients": [
+    {
+      "client_id": "cli_001",
+      "full_name": "Roshan Gurung",
+      "household_id": "hh_01",
+      "email": "roshan.gurung@example.com",
+      "phone": "+44 7700 900001",
+      "preferred_channel": "email",
+      "vulnerability_flags": [],
+      "kyc_last_confirmed_at": "2025-04-14Z",
+      "annual_review_due_at": "2026-04-14Z",
+      "notes": [
+        "Prefers concise emails",
+        "Often travels for work"
+      ]
+    },
+    {
+      "client_id": "cli_002",
+      "full_name": "Meera Patel",
+      "household_id": "hh_02",
+      "email": "meera.patel@example.com",
+      "phone": "+44 7700 900002",
+      "preferred_channel": "email",
+      "vulnerability_flags": [
+        "hearing_impairment"
+      ],
+      "kyc_last_confirmed_at": "2024-11-01Z",
+      "annual_review_due_at": "2025-11-01Z",
+      "notes": [
+        "Prefers written communication",
+        "Needs clear step-by-step instructions"
+      ]
+    },
+    {
+      "client_id": "cli_003",
+      "full_name": "David Chen",
+      "household_id": "hh_03",
+      "email": "david.chen@example.com",
+      "phone": "+44 7700 900003",
+      "preferred_channel": "email",
+      "vulnerability_flags": [],
+      "kyc_last_confirmed_at": "2025-02-20Z",
+      "annual_review_due_at": "2026-02-20Z",
+      "notes": [
+        "High net worth",
+        "Interested in tax efficiency"
+      ]
+    },
+    {
+      "client_id": "cli_004",
+      "full_name": "Emma Williams",
+      "household_id": "hh_04",
+      "email": "emma.williams@example.com",
+      "phone": "+44 7700 900004",
+      "preferred_channel": "email",
+      "vulnerability_flags": [],
+      "kyc_last_confirmed_at": "2024-08-09Z",
+      "annual_review_due_at": "2025-08-09Z",
+      "notes": [
+        "Anxious about volatility",
+        "Needs reassurance + clear rationale"
+      ]
+    },
+    {
+      "client_id": "cli_005",
+      "full_name": "John Jackson",
+      "household_id": "hh_05",
+      "email": "john.jackson@example.com",
+      "phone": "+44 7700 900005",
+      "preferred_channel": "email",
+      "vulnerability_flags": [],
+      "kyc_last_confirmed_at": "2025-06-01Z",
+      "annual_review_due_at": "2026-06-01Z",
+      "notes": [
+        "Busy business owner",
+        "Often slow to respond"
+      ]
+    },
+    {
+      "client_id": "cli_006",
+      "full_name": "Sarah Smith",
+      "household_id": "hh_06",
+      "email": "sarah.smith@example.com",
+      "phone": "+44 7700 900006",
+      "preferred_channel": "email",
+      "vulnerability_flags": [],
+      "kyc_last_confirmed_at": "2024-12-15Z",
+      "annual_review_due_at": "2025-12-15Z",
+      "notes": [
+        "Has children approaching university age"
+      ]
+    }
+  ],
+  "providers": [
+    {
+      "provider_id": "prov_aviva",
+      "name": "Aviva",
+      "channels": [
+        "email",
+        "phone"
+      ],
+      "expected_sla_days": 15,
+      "reliability_score": 0.7
+    },
+    {
+      "provider_id": "prov_lg",
+      "name": "Legal & General",
+      "channels": [
+        "email",
+        "phone",
+        "portal"
+      ],
+      "expected_sla_days": 12,
+      "reliability_score": 0.65
+    },
+    {
+      "provider_id": "prov_stdlife",
+      "name": "Standard Life",
+      "channels": [
+        "email",
+        "phone"
+      ],
+      "expected_sla_days": 20,
+      "reliability_score": 0.55
+    },
+    {
+      "provider_id": "prov_fidelity",
+      "name": "Fidelity",
+      "channels": [
+        "email",
+        "portal"
+      ],
+      "expected_sla_days": 10,
+      "reliability_score": 0.8
+    },
+    {
+      "provider_id": "prov_hsbc",
+      "name": "HSBC",
+      "channels": [
+        "email",
+        "phone"
+      ],
+      "expected_sla_days": 18,
+      "reliability_score": 0.6
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "case_1001",
+      "client_id": "cli_002",
+      "case_type": "annual_review",
+      "status": "active",
+      "opened_at": "2026-01-10Z",
+      "target_date": "2026-02-15Z",
+      "priority": "high",
+      "advisor_id": "adv_01",
+      "summary": "Annual review \u00e2\u20ac\u201d update KYC + risk, confirm objectives, request pension updates",
+      "linked_providers": [
+        "prov_aviva",
+        "prov_lg"
+      ]
+    },
+    {
+      "case_id": "case_1002",
+      "client_id": "cli_001",
+      "case_type": "pension_consolidation",
+      "status": "active",
+      "opened_at": "2026-01-05Z",
+      "target_date": "2026-03-01Z",
+      "priority": "medium",
+      "advisor_id": "adv_01",
+      "summary": "Consolidate two DC pensions \u00e2\u20ac\u201d need LOAs + transfer values",
+      "linked_providers": [
+        "prov_stdlife",
+        "prov_lg"
+      ]
+    },
+    {
+      "case_id": "case_1003",
+      "client_id": "cli_004",
+      "case_type": "investment_topup",
+      "status": "active",
+      "opened_at": "2026-01-18Z",
+      "target_date": "2026-02-28Z",
+      "priority": "medium",
+      "advisor_id": "adv_02",
+      "summary": "ISA top-up \u00e2\u20ac\u201d check allowance + cash, update risk wording",
+      "linked_providers": [
+        "prov_fidelity"
+      ]
+    },
+    {
+      "case_id": "case_1004",
+      "client_id": "cli_003",
+      "case_type": "tax_planning",
+      "status": "active",
+      "opened_at": "2026-01-12Z",
+      "target_date": "2026-02-10Z",
+      "priority": "high",
+      "advisor_id": "adv_02",
+      "summary": "Annual allowance / carry forward \u00e2\u20ac\u201d need payslips + P60s",
+      "linked_providers": []
+    },
+    {
+      "case_id": "case_1005",
+      "client_id": "cli_005",
+      "case_type": "annual_review",
+      "status": "active",
+      "opened_at": "2026-01-02Z",
+      "target_date": "2026-02-05Z",
+      "priority": "high",
+      "advisor_id": "adv_01",
+      "summary": "Annual review \u00e2\u20ac\u201d client slow to respond, provider info pending",
+      "linked_providers": [
+        "prov_hsbc"
+      ]
+    },
+    {
+      "case_id": "case_1006",
+      "client_id": "cli_006",
+      "case_type": "education_planning",
+      "status": "active",
+      "opened_at": "2026-01-20Z",
+      "target_date": "2026-03-15Z",
+      "priority": "low",
+      "advisor_id": "adv_03",
+      "summary": "Education planning \u00e2\u20ac\u201d fact find refresh + goals clarification",
+      "linked_providers": []
+    },
+    {
+      "case_id": "case_1007",
+      "client_id": "cli_001",
+      "case_type": "annual_review",
+      "status": "active",
+      "opened_at": "2026-01-22Z",
+      "target_date": "2026-02-22Z",
+      "priority": "medium",
+      "advisor_id": "adv_01",
+      "summary": "Annual review \u00e2\u20ac\u201d update expenditure + ATR questionnaire",
+      "linked_providers": []
+    }
+  ],
+  "requests": [
+    {
+      "request_id": "req_9001",
+      "case_id": "case_1001",
+      "subject_type": "client",
+      "subject_id": "cli_002",
+      "item_type": "document",
+      "item_name": "Proof of ID (passport/driving licence)",
+      "required_fields": [
+        "photo_page",
+        "expiry_date_visible"
+      ],
+      "acceptable_formats": [
+        "pdf",
+        "jpg",
+        "png"
+      ],
+      "status": "partially_received",
+      "status_reason": "Passport photo received but expiry date cropped",
+      "created_at": "2026-01-10Z",
+      "last_action_at": "2026-01-12Z",
+      "next_action_due_at": "2026-01-19Z",
+      "attempt_count": 2,
+      "max_attempts": 4,
+      "deadline_at": "2026-02-01Z",
+      "risk_level": "high"
+    },
+    {
+      "request_id": "req_9002",
+      "case_id": "case_1001",
+      "subject_type": "client",
+      "subject_id": "cli_002",
+      "item_type": "document",
+      "item_name": "Proof of address (utility bill/bank statement < 3 months)",
+      "required_fields": [
+        "name_match",
+        "address_visible",
+        "dated_within_3_months"
+      ],
+      "acceptable_formats": [
+        "pdf",
+        "jpg",
+        "png"
+      ],
+      "status": "requested",
+      "created_at": "2026-01-10Z",
+      "last_action_at": "2026-01-10Z",
+      "next_action_due_at": "2026-01-17Z",
+      "attempt_count": 1,
+      "max_attempts": 4,
+      "deadline_at": "2026-02-01Z",
+      "risk_level": "high"
+    },
+    {
+      "request_id": "req_9101",
+      "case_id": "case_1001",
+      "subject_type": "provider",
+      "subject_id": "prov_aviva",
+      "item_type": "provider_info",
+      "item_name": "Current valuation + fund breakdown + transfer value + exit penalties",
+      "required_fields": [
+        "valuation",
+        "fund_breakdown",
+        "transfer_value",
+        "exit_penalties"
+      ],
+      "status": "overdue",
+      "created_at": "2026-01-10Z",
+      "last_action_at": "2026-01-25Z",
+      "next_action_due_at": "2026-01-28Z",
+      "attempt_count": 2,
+      "max_attempts": 5,
+      "deadline_at": "2026-02-05Z",
+      "risk_level": "high"
+    },
+    {
+      "request_id": "req_9102",
+      "case_id": "case_1001",
+      "subject_type": "provider",
+      "subject_id": "prov_lg",
+      "item_type": "provider_info",
+      "item_name": "Policy details + restrictions on transfer + guaranteed benefits (if any)",
+      "required_fields": [
+        "policy_details",
+        "transfer_restrictions",
+        "guaranteed_benefits_flag"
+      ],
+      "status": "requested",
+      "created_at": "2026-01-10Z",
+      "last_action_at": "2026-01-10Z",
+      "next_action_due_at": "2026-01-22Z",
+      "attempt_count": 1,
+      "max_attempts": 5,
+      "deadline_at": "2026-02-05Z",
+      "risk_level": "high"
+    },
+    {
+      "request_id": "req_9201",
+      "case_id": "case_1002",
+      "subject_type": "client",
+      "subject_id": "cli_001",
+      "item_type": "signature",
+      "item_name": "Signed Letter of Authority for Standard Life",
+      "required_fields": [
+        "signature_present",
+        "date_present",
+        "matches_name"
+      ],
+      "acceptable_formats": [
+        "pdf",
+        "jpg",
+        "png"
+      ],
+      "status": "requested",
+      "created_at": "2026-01-05Z",
+      "last_action_at": "2026-01-12Z",
+      "next_action_due_at": "2026-01-19Z",
+      "attempt_count": 2,
+      "max_attempts": 4,
+      "deadline_at": "2026-02-10Z",
+      "risk_level": "high"
+    },
+    {
+      "request_id": "req_9202",
+      "case_id": "case_1002",
+      "subject_type": "provider",
+      "subject_id": "prov_stdlife",
+      "item_type": "provider_info",
+      "item_name": "Transfer value + exit penalties + guarantees",
+      "required_fields": [
+        "transfer_value",
+        "exit_penalties",
+        "guarantees"
+      ],
+      "status": "requested",
+      "created_at": "2026-01-10Z",
+      "last_action_at": "2026-01-10Z",
+      "next_action_due_at": "2026-01-30Z",
+      "attempt_count": 1,
+      "max_attempts": 5,
+      "deadline_at": "2026-02-20Z",
+      "risk_level": "low"
+    },
+    {
+      "request_id": "req_9301",
+      "case_id": "case_1004",
+      "subject_type": "client",
+      "subject_id": "cli_003",
+      "item_type": "document",
+      "item_name": "Latest payslips (last 3 months)",
+      "required_fields": [
+        "name_match",
+        "gross_pay",
+        "tax_paid",
+        "employer_name"
+      ],
+      "acceptable_formats": [
+        "pdf",
+        "jpg",
+        "png"
+      ],
+      "status": "requested",
+      "created_at": "2026-01-12Z",
+      "last_action_at": "2026-01-12Z",
+      "next_action_due_at": "2026-01-19Z",
+      "attempt_count": 1,
+      "max_attempts": 4,
+      "deadline_at": "2026-02-01Z",
+      "risk_level": "high"
+    },
+    {
+      "request_id": "req_9302",
+      "case_id": "case_1004",
+      "subject_type": "client",
+      "subject_id": "cli_003",
+      "item_type": "document",
+      "item_name": "P60 for last tax year",
+      "required_fields": [
+        "name_match",
+        "tax_year",
+        "total_pay",
+        "total_tax"
+      ],
+      "acceptable_formats": [
+        "pdf",
+        "jpg",
+        "png"
+      ],
+      "status": "requested",
+      "created_at": "2026-01-12Z",
+      "last_action_at": "2026-01-12Z",
+      "next_action_due_at": "2026-01-19Z",
+      "attempt_count": 1,
+      "max_attempts": 4,
+      "deadline_at": "2026-02-01Z",
+      "risk_level": "high"
+    },
+    {
+      "request_id": "req_9401",
+      "case_id": "case_1005",
+      "subject_type": "client",
+      "subject_id": "cli_005",
+      "item_type": "questionnaire",
+      "item_name": "Expenditure update + ATR questionnaire",
+      "required_fields": [
+        "monthly_expenditure",
+        "attitude_to_risk_answers"
+      ],
+      "acceptable_formats": [
+        "pdf"
+      ],
+      "status": "overdue",
+      "created_at": "2026-01-02Z",
+      "last_action_at": "2026-01-20Z",
+      "next_action_due_at": "2026-01-27Z",
+      "attempt_count": 3,
+      "max_attempts": 4,
+      "deadline_at": "2026-02-01Z",
+      "risk_level": "high"
+    },
+    {
+      "request_id": "req_9402",
+      "case_id": "case_1005",
+      "subject_type": "provider",
+      "subject_id": "prov_hsbc",
+      "item_type": "provider_info",
+      "item_name": "Investment valuation + holdings breakdown + fees",
+      "required_fields": [
+        "valuation",
+        "holdings",
+        "fees"
+      ],
+      "status": "requested",
+      "created_at": "2026-01-08Z",
+      "last_action_at": "2026-01-08Z",
+      "next_action_due_at": "2026-01-26Z",
+      "attempt_count": 1,
+      "max_attempts": 5,
+      "deadline_at": "2026-02-03Z",
+      "risk_level": "high"
+    },
+    {
+      "request_id": "req_9501",
+      "case_id": "case_1007",
+      "subject_type": "client",
+      "subject_id": "cli_001",
+      "item_type": "questionnaire",
+      "item_name": "Annual review meeting confirmation (date/time)",
+      "required_fields": [
+        "confirmed_slot"
+      ],
+      "acceptable_formats": [],
+      "status": "requested",
+      "created_at": "2026-01-22Z",
+      "last_action_at": "2026-01-22Z",
+      "next_action_due_at": "2026-01-29Z",
+      "attempt_count": 1,
+      "max_attempts": 3,
+      "deadline_at": "2026-02-05Z",
+      "risk_level": "high"
+    }
+  ],
+  "interactions": [
+    {
+      "interaction_id": "int_3001",
+      "case_id": "case_1001",
+      "direction": "outbound",
+      "channel": "email",
+      "to": "meera.patel@example.com",
+      "subject": "Annual review \u00e2\u20ac\u201c a few items to complete",
+      "body": "Hi Meera, to complete your annual review please send proof of ID and address. Thanks.",
+      "created_at": "2026-01-10Z",
+      "status": "sent",
+      "linked_request_ids": [
+        "req_9001",
+        "req_9002"
+      ]
+    },
+    {
+      "interaction_id": "int_3010",
+      "case_id": "case_1001",
+      "direction": "inbound",
+      "channel": "email",
+      "from": "meera.patel@example.com",
+      "subject": "Re: Annual review docs",
+      "body": "I\u00e2\u20ac\u2122ve attached my passport photo \u00e2\u20ac\u201c hope this is OK.",
+      "created_at": "2026-01-12Z",
+      "status": "received",
+      "linked_request_ids": [
+        "req_9001"
+      ]
+    }
+  ],
+  "artifacts": [],
+  "validations": [],
+  "actions": [
+    {
+      "action_id": "act_9c93dc2e11",
+      "plan_id": "plan_92ffadd836",
+      "case_id": "case_1001",
+      "request_ids": [
+        "req_9001",
+        "req_9002"
+      ],
+      "action_type": "draft_email",
+      "requires_approval": true,
+      "status": "pending_approval",
+      "priority": "high",
+      "payload": {
+        "to": "meera.patel@example.com",
+        "subject": "Documents needed to progress your case",
+        "body": "Hi Meera Patel,\n\nJust a quick reminder \u2014 we\u2019re still missing the items below to progress your case.\n\n- Proof of ID (passport/driving licence)\n- Proof of address (utility bill/bank statement < 3 months)\n\nIf it\u2019s easier, reply to this email with photos/PDFs attached.\nThanks,\nYour advisory team"
+      },
+      "tone_tag": "clear",
+      "created_at": "2026-02-07T17:27:32.741441Z",
+      "reasoning_tags": [
+        "due_now",
+        "consolidated"
+      ],
+      "case_context": {
+        "client_id": "cli_002",
+        "client_name": "Meera Patel",
+        "case_id": "case_1001",
+        "case_type": "annual_review"
+      },
+      "action_reason": {
+        "why_now": "Next action due",
+        "risk_level": "high",
+        "items_blocking": [
+          "Proof of ID (passport/driving licence)",
+          "Proof of address (utility bill/bank statement < 3 months)"
+        ]
+      }
+    },
+    {
+      "action_id": "act_19f44b9ec1",
+      "plan_id": "plan_92ffadd836",
+      "case_id": "case_1002",
+      "request_ids": [
+        "req_9201"
+      ],
+      "action_type": "draft_email",
+      "requires_approval": true,
+      "status": "pending_approval",
+      "priority": "high",
+      "payload": {
+        "to": "roshan.gurung@example.com",
+        "subject": "Documents needed to progress your case",
+        "body": "Hi Roshan Gurung,\n\nJust a quick reminder \u2014 we\u2019re still missing the items below to progress your case.\n\n- Signed Letter of Authority for Standard Life\n\nIf it\u2019s easier, reply to this email with photos/PDFs attached.\nThanks,\nYour advisory team"
+      },
+      "tone_tag": "clear",
+      "created_at": "2026-02-07T17:27:32.741460Z",
+      "reasoning_tags": [
+        "due_now",
+        "consolidated"
+      ],
+      "case_context": {
+        "client_id": "cli_001",
+        "client_name": "Roshan Gurung",
+        "case_id": "case_1002",
+        "case_type": "pension_consolidation"
+      },
+      "action_reason": {
+        "why_now": "Next action due",
+        "risk_level": "high",
+        "items_blocking": [
+          "Signed Letter of Authority for Standard Life"
+        ]
+      }
+    },
+    {
+      "action_id": "act_8a077753a7",
+      "plan_id": "plan_92ffadd836",
+      "case_id": "case_1004",
+      "request_ids": [
+        "req_9301",
+        "req_9302"
+      ],
+      "action_type": "draft_email",
+      "requires_approval": true,
+      "status": "pending_approval",
+      "priority": "high",
+      "payload": {
+        "to": "david.chen@example.com",
+        "subject": "Documents needed to progress your case",
+        "body": "Hi David Chen,\n\nTo keep everything on track, could you please send the items below?\n\n- Latest payslips (last 3 months)\n- P60 for last tax year\n\nIf it\u2019s easier, reply to this email with photos/PDFs attached.\nThanks,\nYour advisory team"
+      },
+      "tone_tag": "friendly",
+      "created_at": "2026-02-07T17:27:32.741471Z",
+      "reasoning_tags": [
+        "due_now",
+        "consolidated"
+      ],
+      "case_context": {
+        "client_id": "cli_003",
+        "client_name": "David Chen",
+        "case_id": "case_1004",
+        "case_type": "tax_planning"
+      },
+      "action_reason": {
+        "why_now": "Next action due",
+        "risk_level": "high",
+        "items_blocking": [
+          "Latest payslips (last 3 months)",
+          "P60 for last tax year"
+        ]
+      }
+    },
+    {
+      "action_id": "act_011b1192a3",
+      "plan_id": "plan_92ffadd836",
+      "case_id": "case_1005",
+      "request_ids": [
+        "req_9401"
+      ],
+      "action_type": "draft_email",
+      "requires_approval": true,
+      "status": "pending_approval",
+      "priority": "high",
+      "payload": {
+        "to": "john.jackson@example.com",
+        "subject": "Documents needed to progress your case",
+        "body": "Hi John Jackson,\n\nWe\u2019re now close to the deadline for progressing this. Please send the items below as soon as you can.\n\n- Expenditure update + ATR questionnaire\n\nIf it\u2019s easier, reply to this email with photos/PDFs attached.\nThanks,\nYour advisory team"
+      },
+      "tone_tag": "firm",
+      "created_at": "2026-02-07T17:27:32.741479Z",
+      "reasoning_tags": [
+        "due_now",
+        "consolidated"
+      ],
+      "case_context": {
+        "client_id": "cli_005",
+        "client_name": "John Jackson",
+        "case_id": "case_1005",
+        "case_type": "annual_review"
+      },
+      "action_reason": {
+        "why_now": "Next action due",
+        "risk_level": "high",
+        "items_blocking": [
+          "Expenditure update + ATR questionnaire"
+        ]
+      }
+    },
+    {
+      "action_id": "act_89edc0c681",
+      "plan_id": "plan_92ffadd836",
+      "case_id": "case_1007",
+      "request_ids": [
+        "req_9501"
+      ],
+      "action_type": "draft_email",
+      "requires_approval": true,
+      "status": "pending_approval",
+      "priority": "high",
+      "payload": {
+        "to": "roshan.gurung@example.com",
+        "subject": "Documents needed to progress your case",
+        "body": "Hi Roshan Gurung,\n\nTo keep everything on track, could you please send the items below?\n\n- Annual review meeting confirmation (date/time)\n\nIf it\u2019s easier, reply to this email with photos/PDFs attached.\nThanks,\nYour advisory team"
+      },
+      "tone_tag": "friendly",
+      "created_at": "2026-02-07T17:27:32.741487Z",
+      "reasoning_tags": [
+        "due_now",
+        "consolidated"
+      ],
+      "case_context": {
+        "client_id": "cli_001",
+        "client_name": "Roshan Gurung",
+        "case_id": "case_1007",
+        "case_type": "annual_review"
+      },
+      "action_reason": {
+        "why_now": "Next action due",
+        "risk_level": "high",
+        "items_blocking": [
+          "Annual review meeting confirmation (date/time)"
+        ]
+      }
+    },
+    {
+      "action_id": "act_e31fa7d827",
+      "plan_id": "plan_92ffadd836",
+      "case_id": "case_1001",
+      "request_ids": [
+        "req_9101"
+      ],
+      "action_type": "draft_email",
+      "requires_approval": true,
+      "status": "pending_approval",
+      "priority": "high",
+      "payload": {
+        "to": "servicing@aviva.co.uk",
+        "subject": "Chasing outstanding information \u2013 ref case_1001/prov_aviva",
+        "body": "Hello Aviva,\n\nPlease can you confirm the status of our request (ref case_1001/prov_aviva). We submitted the LOA and are awaiting the requested information.\n\nKind regards,\nAdviser Support"
+      },
+      "tone_tag": "professional",
+      "created_at": "2026-02-07T17:27:32.741497Z",
+      "reasoning_tags": [
+        "sla_breached"
+      ],
+      "case_context": {
+        "client_id": "cli_001",
+        "client_name": "Roshan Gurung",
+        "case_id": "case_1001",
+        "case_type": "annual_review"
+      },
+      "action_reason": {
+        "why_now": "Next action due",
+        "risk_level": "high",
+        "items_blocking": [
+          "Current valuation + fund breakdown + transfer value + exit penalties"
+        ]
+      }
+    },
+    {
+      "action_id": "act_300417460b",
+      "plan_id": "plan_92ffadd836",
+      "case_id": "case_1001",
+      "request_ids": [
+        "req_9102"
+      ],
+      "action_type": "draft_email",
+      "requires_approval": true,
+      "status": "pending_approval",
+      "priority": "high",
+      "payload": {
+        "to": "servicing@legal&general.co.uk",
+        "subject": "Chasing outstanding information \u2013 ref case_1001/prov_lg",
+        "body": "Hello Legal & General,\n\nPlease can you confirm the status of our request (ref case_1001/prov_lg). We submitted the LOA and are awaiting the requested information.\n\nKind regards,\nAdviser Support"
+      },
+      "tone_tag": "professional",
+      "created_at": "2026-02-07T17:27:32.741506Z",
+      "reasoning_tags": [
+        "due_now"
+      ],
+      "case_context": {
+        "client_id": "cli_001",
+        "client_name": "Roshan Gurung",
+        "case_id": "case_1001",
+        "case_type": "annual_review"
+      },
+      "action_reason": {
+        "why_now": "Next action due",
+        "risk_level": "high",
+        "items_blocking": [
+          "Policy details + restrictions on transfer + guaranteed benefits (if any)"
+        ]
+      }
+    },
+    {
+      "action_id": "act_c3f19ae39c",
+      "plan_id": "plan_92ffadd836",
+      "case_id": "case_1002",
+      "request_ids": [
+        "req_9202"
+      ],
+      "action_type": "draft_email",
+      "requires_approval": true,
+      "status": "pending_approval",
+      "priority": "medium",
+      "payload": {
+        "to": "servicing@standardlife.co.uk",
+        "subject": "Chasing outstanding information \u2013 ref case_1002/prov_stdlife",
+        "body": "Hello Standard Life,\n\nPlease can you confirm the status of our request (ref case_1002/prov_stdlife). We submitted the LOA and are awaiting the requested information.\n\nKind regards,\nAdviser Support"
+      },
+      "tone_tag": "professional",
+      "created_at": "2026-02-07T17:27:32.741514Z",
+      "reasoning_tags": [
+        "due_now"
+      ],
+      "case_context": {
+        "client_id": "cli_001",
+        "client_name": "Roshan Gurung",
+        "case_id": "case_1002",
+        "case_type": "pension_consolidation"
+      },
+      "action_reason": {
+        "why_now": "Next action due",
+        "risk_level": "low",
+        "items_blocking": [
+          "Transfer value + exit penalties + guarantees"
+        ]
+      }
+    },
+    {
+      "action_id": "act_332059b3df",
+      "plan_id": "plan_92ffadd836",
+      "case_id": "case_1005",
+      "request_ids": [
+        "req_9402"
+      ],
+      "action_type": "draft_email",
+      "requires_approval": true,
+      "status": "pending_approval",
+      "priority": "high",
+      "payload": {
+        "to": "servicing@hsbc.co.uk",
+        "subject": "Chasing outstanding information \u2013 ref case_1005/prov_hsbc",
+        "body": "Hello HSBC,\n\nPlease can you confirm the status of our request (ref case_1005/prov_hsbc). We submitted the LOA and are awaiting the requested information.\n\nKind regards,\nAdviser Support"
+      },
+      "tone_tag": "professional",
+      "created_at": "2026-02-07T17:27:32.741523Z",
+      "reasoning_tags": [
+        "due_now"
+      ],
+      "case_context": {
+        "client_id": "cli_001",
+        "client_name": "Roshan Gurung",
+        "case_id": "case_1005",
+        "case_type": "annual_review"
+      },
+      "action_reason": {
+        "why_now": "Next action due",
+        "risk_level": "high",
+        "items_blocking": [
+          "Investment valuation + holdings breakdown + fees"
+        ]
+      }
+    }
+  ],
+  "plans": [
+    {
+      "plan_id": "plan_92ffadd836",
+      "generated_at": "2026-02-07T17:27:32.741528Z",
+      "summary": "Created 9 draft actions",
+      "action_ids": [
+        "act_9c93dc2e11",
+        "act_19f44b9ec1",
+        "act_8a077753a7",
+        "act_011b1192a3",
+        "act_89edc0c681",
+        "act_e31fa7d827",
+        "act_300417460b",
+        "act_c3f19ae39c",
+        "act_332059b3df"
+      ]
+    }
+  ]
+}
